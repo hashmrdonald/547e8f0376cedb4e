@@ -1,0 +1,373 @@
+[Script Info]
+Title: English (US)
+Original Script: abcasahi  [http://www.crunchyroll.com/user/abcasahi]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,0010,0010,0008,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Show_Title - Sus Maid,Arial,36,&H006A444B,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0010,0010,0018,1
+Style: Ep_Title - Sus Maid,Trebuchet MS,20,&H00B40885,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,150,0,0,1,2,0,3,0010,0040,0060,1
+Style: Narration - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Flashback - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Flashback_Italics - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Flashback - Top - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: Flashback_Italics - Top - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_23180_243_The_Maid_I_Hired,Arial,26,&H006A444B,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0000,0293,0176,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00120301,&H78000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_13327_94_Understood__I_wi,Trebuchet MS,22,&H00FDFDF7,&H000000FF,&H00120301,&H78000000,-1,0,0,0,100,100,0,0,1,0,0,8,0160,0077,0015,1
+Style: sign_13327_96_Hurry___Hurry_up,Trebuchet MS,22,&H00797C7A,&H000000FF,&H00F7FAF8,&H78000000,-1,0,0,0,100,100,0,0,3,0,0,8,0162,0134,0178,1
+Style: sign_13327_95_Tsukasa_,Trebuchet MS,22,&H00797C7A,&H000000FF,&H00120301,&H78000000,-1,0,0,0,100,100,0,0,1,0,0,8,0067,0479,0274,1
+Style: sign_13406_97_Give_me_details_,Trebuchet MS,22,&H00797C7A,&H000000FF,&H00F7FAF8,&H78000000,-1,0,0,0,100,100,0,0,3,0,0,8,0105,0070,0177,1
+Style: sign_13517_98_Was_it_about_rom,Trebuchet MS,22,&H00797C7A,&H000000FF,&H00F7FAF8,&H78000000,-1,0,0,0,100,100,0,0,3,0,0,8,0168,0221,0232,1
+Style: sign_13545_99_I_want_to_join__,Trebuchet MS,22,&H00797C7A,&H000000FF,&H00F7FAF8,&H78000000,-1,0,0,0,100,100,0,0,3,0,0,8,0175,0256,0205,1
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00120301,&H78000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_6728_50_Shrimp,Arial,28,&H00C6C6CB,&H000000FF,&H0040464A,&H00C8C4C9,-1,0,0,0,115,115,0,0,1,1,3,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.97,0:00:06.38,Main,Lilith,0000,0000,0000,,Natsume, I've baked some cookies.
+Dialogue: 0,0:00:06.38,0:00:08.38,Main,Lilith,0000,0000,0000,,Would you like to...
+Dialogue: 0,0:00:10.33,0:00:12.48,Italics,Lilith,0000,0000,0000,,I wonder where she's gone.
+Dialogue: 0,0:00:39.32,0:00:44.33,Show_Title - Sus Maid,,0000,0000,0000,,{\fad(3175,0)}The {\fs40\c&H953CA0&}Maid {\c\fs}I Hired Recently\NIs {\fs40\c&H953CA0&}Mysterious
+Dialogue: 0,0:01:58.57,0:02:03.45,Ep_Title - Sus Maid,Text,0000,0000,0000,,{\fad(500,500)\blur2\an2\fsp.5\q2\pos(398,305)}Episode 10:  For Whom Do the Stars Fall
+Dialogue: 0,0:02:01.44,0:02:02.90,Top,Tsukasa,0000,0000,0000,,Yuuri-san!
+Dialogue: 0,0:02:02.90,0:02:04.80,Top,Yuuri,0000,0000,0000,,What is it, Gojouin?
+Dialogue: 0,0:02:04.80,0:02:08.11,Main,Tsukasa,0000,0000,0000,,Have you made any progress \Nwith your maid since last time?
+Dialogue: 0,0:02:16.15,0:02:20.58,Italics,Yuuri,0000,0000,0000,,I haven't told Gojouin anything \Nafter the help she gave me.
+Dialogue: 0,0:02:22.24,0:02:25.33,Main,Yuuri,0000,0000,0000,,I was able to tell Lilith that I love her.
+Dialogue: 0,0:02:26.34,0:02:27.44,Main,Tsukasa,0000,0000,0000,,Finally!
+Dialogue: 0,0:02:27.44,0:02:29.32,Main,Tsukasa,0000,0000,0000,,It finally happened!
+Dialogue: 0,0:02:29.32,0:02:31.23,Main,Tsukasa,0000,0000,0000,,Congratulations!
+Dialogue: 0,0:02:31.23,0:02:31.87,Main,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:02:31.87,0:02:32.94,Main,Tsukasa,0000,0000,0000,,And then?
+Dialogue: 0,0:02:32.94,0:02:34.97,Main,Tsukasa,0000,0000,0000,,And then what happened?
+Dialogue: 0,0:02:34.97,0:02:36.15,Main,Tsukasa,0000,0000,0000,,What did she say?
+Dialogue: 0,0:02:36.15,0:02:37.80,Main,Tsukasa,0000,0000,0000,,What are your plans now?
+Dialogue: 0,0:02:37.80,0:02:42.18,Main,Tsukasa,0000,0000,0000,,I imagine things must have \Nchanged quite a bit since then!
+Dialogue: 0,0:02:42.99,0:02:44.77,Main,Yuuri,0000,0000,0000,,What's changed?
+Dialogue: 0,0:02:47.87,0:02:49.63,Main,Yuuri,0000,0000,0000,,We have a new member of the family.
+Dialogue: 0,0:03:06.56,0:03:08.75,Main,Tsukasa,0000,0000,0000,,I see. So that's what you meant.
+Dialogue: 0,0:03:08.98,0:03:09.95,Main,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:03:09.95,0:03:13.25,Main,Yuuri,0000,0000,0000,,The mansion's been quite a \Nbit livelier, thanks to her.
+Dialogue: 0,0:03:13.25,0:03:16.44,Main,Yuuri,0000,0000,0000,,But it seems she doesn't \Nthink very highly of me.
+Dialogue: 0,0:03:16.44,0:03:18.25,Main,Tsukasa,0000,0000,0000,,Does she really not?
+Dialogue: 0,0:03:18.25,0:03:21.51,Main,Yuuri,0000,0000,0000,,I want to be friends with Natsume, though.
+Dialogue: 0,0:03:22.44,0:03:26.14,Main,Yuuri,0000,0000,0000,,She loves Lilith, too, after all.
+Dialogue: 0,0:03:31.76,0:03:36.53,Main,Tsukasa,0000,0000,0000,,That is most definitely... a rival in love!
+Dialogue: 0,0:03:38.52,0:03:40.17,Main,Natsume,0000,0000,0000,,So cold...
+Dialogue: 0,0:03:40.17,0:03:42.83,Main,Natsume,0000,0000,0000,,What's taking that brat so long?
+Dialogue: 0,0:03:45.79,0:03:47.61,Main,Natsume,0000,0000,0000,,Finally, he's here.
+Dialogue: 0,0:03:51.34,0:03:52.67,Italics,Natsume,0000,0000,0000,,Who's that?
+Dialogue: 0,0:03:52.67,0:03:54.52,Italics,Natsume,0000,0000,0000,,W-Wait...
+Dialogue: 0,0:03:54.52,0:03:58.53,Italics,Natsume,0000,0000,0000,,Does he have a secret girlfriend, \Neven though he said he loves Lilith?
+Dialogue: 0,0:03:58.77,0:04:00.93,Italics,Natsume,0000,0000,0000,,I will never approve of this!
+Dialogue: 0,0:04:00.93,0:04:03.65,Italics,Natsume,0000,0000,0000,,I should definitely take Lilith home!
+Dialogue: 0,0:04:06.48,0:04:09.92,Main,Tsukasa,0000,0000,0000,,She's a necessary part of any love story!
+Dialogue: 0,0:04:10.59,0:04:15.66,Main,Tsukasa,0000,0000,0000,,This is the kind of messy drama that I love!
+Dialogue: 0,0:04:17.55,0:04:20.09,Main,Tsukasa,0000,0000,0000,,A former love and a new love...
+Dialogue: 0,0:04:20.09,0:04:23.04,Main,Tsukasa,0000,0000,0000,,A damsel's heart wavering between the two...
+Dialogue: 0,0:04:23.04,0:04:25.63,Main,Tsukasa,0000,0000,0000,,Yes! More of this!
+Dialogue: 0,0:04:26.04,0:04:29.89,Main,Tsukasa,0000,0000,0000,,This is getting fun!
+Dialogue: 0,0:04:28.46,0:04:32.16,Main,Fujisaki,0000,0000,0000,,Young lady, I've come to pick you up.
+Dialogue: 0,0:04:33.02,0:04:34.37,Main,Fujisaki,0000,0000,0000,,We're leaving.
+Dialogue: 0,0:04:34.37,0:04:37.01,Main,Tsukasa,0000,0000,0000,,But it was just getting good!
+Dialogue: 0,0:04:44.49,0:04:49.51,Italics,Natsume,0000,0000,0000,,W-Wasn't that the one famous for being \Nthe worst student at the academy,
+Dialogue: 0,0:04:49.51,0:04:51.08,Italics,Natsume,0000,0000,0000,,Fujisaki-senpai?!
+Dialogue: 0,0:04:52.26,0:04:53.75,Italics,Natsume,0000,0000,0000,,Oh, no!
+Dialogue: 0,0:04:53.75,0:04:56.55,Italics,Natsume,0000,0000,0000,,What if she thinks I'm \Npicking a fight with her?
+Dialogue: 0,0:04:57.76,0:04:58.81,Main,Yuuri,0000,0000,0000,,Natsume?
+Dialogue: 0,0:04:58.81,0:05:00.14,Main,Natsume,0000,0000,0000,,Y-Yes?
+Dialogue: 0,0:05:00.14,0:05:02.05,Main,Natsume,0000,0000,0000,,How may I help you?
+Dialogue: 0,0:05:02.05,0:05:04.78,Main,Natsume,0000,0000,0000,,I haven't seen anything.
+Dialogue: 0,0:05:05.11,0:05:07.64,Main,Yuuri,0000,0000,0000,,What are you doing out here?
+Dialogue: 0,0:05:08.69,0:05:10.66,Main,Natsume,0000,0000,0000,,I'm here to take you home.
+Dialogue: 0,0:05:13.41,0:05:17.50,Main,Natsume,0000,0000,0000,,Oh. She's just a classmate?
+Dialogue: 0,0:05:17.50,0:05:20.14,Main,Yuuri,0000,0000,0000,,What else would she be besides a classmate?
+Dialogue: 0,0:05:20.14,0:05:22.96,Main,Natsume,0000,0000,0000,,Y-You're still a kid. \NYou don't need to know yet.
+Dialogue: 0,0:05:25.52,0:05:28.97,Main,Yuuri,0000,0000,0000,,Anyway, why did you come today?
+Dialogue: 0,0:05:29.71,0:05:32.68,Main,Natsume,0000,0000,0000,,Well, y'know...
+Dialogue: 0,0:05:32.68,0:05:35.50,Main,Natsume,0000,0000,0000,,It's because I'm thinking \Nof going home soon.
+Dialogue: 0,0:05:35.50,0:05:37.68,Main,Natsume,0000,0000,0000,,So I just wanted to say goodbye.
+Dialogue: 0,0:05:38.70,0:05:41.04,Main,Yuuri,0000,0000,0000,,Oh... You're leaving?
+Dialogue: 0,0:05:42.64,0:05:44.12,Main,Natsume,0000,0000,0000,,Gonna be lonely?
+Dialogue: 0,0:05:44.12,0:05:46.11,Main,Yuuri,0000,0000,0000,,I won't be lonely.
+Dialogue: 0,0:05:46.11,0:05:47.85,Main,Natsume,0000,0000,0000,,You're such a brat.
+Dialogue: 0,0:05:49.36,0:05:51.31,Main,Natsume,0000,0000,0000,,S-So, anyway...
+Dialogue: 0,0:05:51.31,0:05:53.52,Main,Natsume,0000,0000,0000,,It's Christmas soon, right?
+Dialogue: 0,0:05:53.52,0:05:56.79,Main,Natsume,0000,0000,0000,,Do you know what Lilith wants?
+Dialogue: 0,0:05:56.79,0:05:57.54,Main,Guy A,0000,0000,0000,,Hey.
+Dialogue: 0,0:05:58.31,0:06:00.29,Main,Guy A,0000,0000,0000,,Watch where you're going.
+Dialogue: 0,0:06:00.29,0:06:01.68,Main,Guy B,0000,0000,0000,,Damn it.
+Dialogue: 0,0:06:01.68,0:06:03.18,Main,Guy B,0000,0000,0000,,You'd better pay.
+Dialogue: 0,0:06:03.45,0:06:05.81,Italics,Natsume,0000,0000,0000,,He's getting himself in trouble!
+Dialogue: 0,0:06:06.85,0:06:09.14,Main,Yuuri,0000,0000,0000,,You were the ones who bumped into me.
+Dialogue: 0,0:06:10.82,0:06:12.80,Main,Guy B,0000,0000,0000,,S-Say that again!
+Dialogue: 0,0:06:12.80,0:06:15.43,Main,Guy B,0000,0000,0000,,Do you have proof that we bumped into you?
+Dialogue: 0,0:06:15.43,0:06:17.75,Main,Yuuri,0000,0000,0000,,There's no proof that I \Nbumped into you, either.
+Dialogue: 0,0:06:18.13,0:06:19.65,Main,Guy A,0000,0000,0000,,Damn brat...
+Dialogue: 0,0:06:19.65,0:06:21.48,Main,Guy A,0000,0000,0000,,Do you know who you're dealing with?!
+Dialogue: 0,0:06:25.78,0:06:29.59,Main,Natsume,0000,0000,0000,,Aren't you embarrassed, \Ngetting so mad at a kid?
+Dialogue: 0,0:06:29.59,0:06:32.38,Main,Guy A,0000,0000,0000,,Huh? This is none of your business. Piss off!
+Dialogue: 0,0:06:32.38,0:06:33.04,Main,Natsume,0000,0000,0000,,Hm?
+Dialogue: 0,0:06:34.50,0:06:37.33,Main,Guy B,0000,0000,0000,,Th-That's not what we...
+Dialogue: 0,0:06:38.55,0:06:40.72,Main,Guy A; Guy B,0000,0000,0000,,We're sorry!
+Dialogue: 0,0:06:41.65,0:06:42.46,Main,Natsume,0000,0000,0000,,Hey.
+Dialogue: 0,0:06:43.66,0:06:46.72,Main,Natsume,0000,0000,0000,,You talked back to those high schoolers.
+Dialogue: 0,0:06:46.72,0:06:47.59,Main,Natsume,0000,0000,0000,,Good going.
+Dialogue: 0,0:06:48.81,0:06:51.92,Main,Natsume,0000,0000,0000,,But don't put yourself in too much danger.
+Dialogue: 0,0:06:51.92,0:06:54.31,Main,Natsume,0000,0000,0000,,You'll make Lilith worry.
+Dialogue: 0,0:06:55.41,0:06:57.63,Main,Yuuri,0000,0000,0000,,You're right. Sorry.
+Dialogue: 0,0:06:58.01,0:06:59.69,Main,Yuuri,0000,0000,0000,,Thanks for helping me.
+Dialogue: 0,0:06:59.69,0:07:02.47,Main,Yuuri,0000,0000,0000,,You were awesome, Natsume.
+Dialogue: 0,0:07:02.47,0:07:03.82,Main,Natsume,0000,0000,0000,,It was nothing.
+Dialogue: 0,0:07:03.82,0:07:07.17,Main,Yuuri,0000,0000,0000,,I know! Let me do something to thank you.
+Dialogue: 0,0:07:07.17,0:07:09.07,Main,Natsume,0000,0000,0000,,Huh? Thank me?
+Dialogue: 0,0:07:09.07,0:07:10.70,Main,Natsume,0000,0000,0000,,I don't need that.
+Dialogue: 0,0:07:10.70,0:07:11.83,Main,Yuuri,0000,0000,0000,,Why not?
+Dialogue: 0,0:07:11.83,0:07:14.29,Main,Yuuri,0000,0000,0000,,You saved me from getting into trouble.
+Dialogue: 0,0:07:14.29,0:07:15.99,Main,Yuuri,0000,0000,0000,,So I want to thank you.
+Dialogue: 0,0:07:16.21,0:07:19.40,Main,Natsume,0000,0000,0000,,I don't know what to say to that.
+Dialogue: 0,0:07:20.68,0:07:21.84,Main,Natsume,0000,0000,0000,,Okay...
+Dialogue: 0,0:07:22.13,0:07:25.31,Main,Natsume,0000,0000,0000,,There's something I want \Nyour help with, then.
+Dialogue: 0,0:07:30.74,0:07:31.84,Main,Lilith,0000,0000,0000,,Natsume?
+Dialogue: 0,0:07:31.84,0:07:35.02,Main,Lilith,0000,0000,0000,,Did you go out to pick up the young master?
+Dialogue: 0,0:07:35.48,0:07:37.60,Main,Natsume,0000,0000,0000,,Yeah, I figured why not, for a change.
+Dialogue: 0,0:07:37.84,0:07:41.61,Main,Lilith,0000,0000,0000,,You could have told me, then.
+Dialogue: 0,0:07:44.02,0:07:45.91,Main,Yuuri,0000,0000,0000,,Well, we'd better get going.
+Dialogue: 0,0:07:45.91,0:07:47.45,Main,Yuuri,0000,0000,0000,,Let's go, Natsume.
+Dialogue: 0,0:07:47.45,0:07:49.13,Main,Natsume,0000,0000,0000,,R-Right.
+Dialogue: 0,0:07:54.24,0:07:57.65,Italics,Lilith,0000,0000,0000,,Something seemed off about those two.
+Dialogue: 0,0:07:57.65,0:07:59.24,Main,Yuuri,0000,0000,0000,,How many times do I have to tell you?!
+Dialogue: 0,0:07:59.46,0:08:02.55,Main,Natsume,0000,0000,0000,,What?! This is obviously the better one!
+Dialogue: 0,0:08:02.55,0:08:03.98,Main,Yuuri,0000,0000,0000,,No, no!
+Dialogue: 0,0:08:03.98,0:08:08.10,Main,Yuuri,0000,0000,0000,,Lilith's childlike charm is part \Nof what's so attractive about her!
+Dialogue: 0,0:08:09.90,0:08:11.83,Main,Natsume,0000,0000,0000,,No freaking way!
+Dialogue: 0,0:08:11.83,0:08:16.00,Main,Natsume,0000,0000,0000,,It's her grown-up, \Nmature side that's so awesome!
+Dialogue: 0,0:08:20.75,0:08:23.58,Main,Lilith,0000,0000,0000,,I'm glad they're getting along better.
+Dialogue: 0,0:08:25.60,0:08:26.95,Main,Yuuri,0000,0000,0000,,Is something the matter?
+Dialogue: 0,0:08:27.74,0:08:28.70,Main,Natsume,0000,0000,0000,,Er, no.
+Dialogue: 0,0:08:28.70,0:08:31.40,Main,Natsume,0000,0000,0000,,Anyway, I'm not here to argue with you.
+Dialogue: 0,0:08:31.40,0:08:35.84,Main,Yuuri,0000,0000,0000,,You said you wanted me to \Nhelp you choose a gift.
+Dialogue: 0,0:08:38.43,0:08:41.59,Main,Natsume,0000,0000,0000,,So anyway, back to our discussion.
+Dialogue: 0,0:08:42.78,0:08:44.35,Flashback - Sus Maid,Yuuri,0000,0000,0000,,A surprise?
+Dialogue: 0,0:08:44.56,0:08:45.42,Flashback - Sus Maid,Natsume,0000,0000,0000,,Yeah.
+Dialogue: 0,0:08:45.42,0:08:49.00,Flashback - Sus Maid,Natsume,0000,0000,0000,,We're putting together a Christmas \Nparty without telling Lilith.
+Dialogue: 0,0:08:49.00,0:08:50.59,Flashback - Sus Maid,Yuuri,0000,0000,0000,,Why is it a secret?
+Dialogue: 0,0:08:50.98,0:08:52.48,Flashback - Sus Maid,Natsume,0000,0000,0000,,Isn't it obvious?
+Dialogue: 0,0:08:52.48,0:08:56.09,Flashback - Sus Maid,Natsume,0000,0000,0000,,We're going to keep it a secret, \Nand surprise her on the day of.
+Dialogue: 0,0:08:57.60,0:08:59.47,Flashback - Sus Maid,Yuuri,0000,0000,0000,,That makes sense.
+Dialogue: 0,0:09:00.37,0:09:01.63,Flashback - Sus Maid,Natsume,0000,0000,0000,,It's a deal.
+Dialogue: 0,0:09:05.66,0:09:10.46,Main,Yuuri,0000,0000,0000,,I'm going to tell Lilith that I've been \Ninvited to Gojouin's Christmas party.
+Dialogue: 0,0:09:10.46,0:09:15.28,Main,Natsume,0000,0000,0000,,And I'm going to take her out, then bring \Nher back to the mansion in time.
+Dialogue: 0,0:09:16.18,0:09:20.09,Italics,Natsume,0000,0000,0000,,That way, I can figure out what \Nshe wants while we're out, too.
+Dialogue: 0,0:09:20.09,0:09:21.72,Italics,Natsume,0000,0000,0000,,Two birds with one stone.
+Dialogue: 0,0:09:24.59,0:09:29.40,Main,Natsume,0000,0000,0000,,O-Oh, yeah, Christmas is coming up soon, huh?
+Dialogue: 0,0:09:29.40,0:09:30.67,Main,Lilith,0000,0000,0000,,It is.
+Dialogue: 0,0:09:30.67,0:09:33.67,Main,Lilith,0000,0000,0000,,It's hard not to be excited about \NChristmas, for some reason.
+Dialogue: 0,0:09:33.67,0:09:35.81,Main,Lilith,0000,0000,0000,,Young master, about our plans for the day...
+Dialogue: 0,0:09:36.62,0:09:41.76,Main,Yuuri,0000,0000,0000,,Sorry, Lilith, I've been invited to \Na party at Gojouin's for Christmas.
+Dialogue: 0,0:09:42.99,0:09:45.70,Main,Lilith,0000,0000,0000,,Is that true, young master?
+Dialogue: 0,0:09:46.73,0:09:47.86,Main,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:09:47.86,0:09:50.94,Main,Yuuri,0000,0000,0000,,I'm going to be having \Ndinner at her place, too.
+Dialogue: 0,0:09:52.10,0:09:53.66,Main,Lilith,0000,0000,0000,,I see.
+Dialogue: 0,0:09:53.66,0:09:58.54,Main,Natsume,0000,0000,0000,,L-Lilith, why don't the two of \Nus go out on Christmas, then?
+Dialogue: 0,0:09:58.54,0:10:00.84,Main,Lilith,0000,0000,0000,,Okay. Thank you.
+Dialogue: 0,0:10:01.32,0:10:06.61,Main,Lilith,0000,0000,0000,,Young master, please enjoy \NGojouin-sama's party.
+Dialogue: 0,0:10:07.30,0:10:08.29,Main,Yuuri,0000,0000,0000,,Yeah...
+Dialogue: 0,0:10:19.61,0:10:23.32,Italics,Lilith,0000,0000,0000,,I need to at least give him a present.
+Dialogue: 0,0:10:26.82,0:10:29.75,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\b1\fs12\an5\c&H285E68&\3c&H9BBCC4&\shad0\pos(184.666,294.667)}Atel\N\NAcademy
+Dialogue: 1,0:10:27.18,0:10:29.74,Main,Tsukasa,0000,0000,0000,,Is what you just said true?
+Dialogue: 0,0:10:29.75,0:10:32.32,Main,Yuuri,0000,0000,0000,,Yeah. Would you and—
+Dialogue: 0,0:10:32.32,0:10:34.95,Main,Tsukasa,0000,0000,0000,,By all means, I'd love to join!
+Dialogue: 0,0:10:34.95,0:10:36.07,Italics,Yuuri,0000,0000,0000,,She's so close.
+Dialogue: 0,0:10:36.29,0:10:38.23,Main,Tsukasa,0000,0000,0000,,A Christmas surprise...
+Dialogue: 0,0:10:38.23,0:10:40.12,Main,Tsukasa,0000,0000,0000,,That's a great idea!
+Dialogue: 0,0:10:40.12,0:10:43.53,Main,Tsukasa,0000,0000,0000,,I've read plenty of books on the subject.
+Dialogue: 0,0:10:44.26,0:10:48.04,Main,Tsukasa,0000,0000,0000,,First, you're going to need \Nto do something romantic.
+Dialogue: 0,0:10:49.63,0:10:52.54,Main,Tsukasa,0000,0000,0000,,A helicopter ride for a \Nview of the nightscape...
+Dialogue: 0,0:10:52.77,0:10:55.72,Main,Tsukasa,0000,0000,0000,,Rent out a ship for a dinner cruise...
+Dialogue: 0,0:10:56.44,0:10:59.99,Main,Tsukasa,0000,0000,0000,,And the finale is in a bathroom with \Nrose petals floating in the bathtub,
+Dialogue: 0,0:10:59.99,0:11:02.53,Main,Tsukasa,0000,0000,0000,,candles to set the mood,
+Dialogue: 0,0:11:02.53,0:11:05.80,Main,Tsukasa,0000,0000,0000,,and a Chambery and Christmas cake toast!
+Dialogue: 0,0:11:06.31,0:11:10.35,Main,Tsukasa,0000,0000,0000,,Then the two share words of love, and...
+Dialogue: 0,0:11:11.84,0:11:14.88,Main,Yuuri,0000,0000,0000,,I-I don't think I get it, but thanks.
+Dialogue: 0,0:11:15.80,0:11:21.10,Main,Tsukasa,0000,0000,0000,,I'm sorry, I lost control of myself.
+Dialogue: 0,0:11:21.10,0:11:24.08,Main,Tsukasa,0000,0000,0000,,So, what exactly are your plans?
+Dialogue: 0,0:11:24.31,0:11:28.06,Main,Yuuri,0000,0000,0000,,Actually, I wanted to \Ntalk to you about that.
+Dialogue: 0,0:11:30.63,0:11:33.51,Main,Lilith,0000,0000,0000,,Are you really going to \Nbe all right on your own?
+Dialogue: 0,0:11:33.74,0:11:35.01,Main,Yuuri,0000,0000,0000,,I'll be fine.
+Dialogue: 0,0:11:35.01,0:11:38.65,Main,Yuuri,0000,0000,0000,,I've been to Gojouin's house lots \Nof times. I know how to get there.
+Dialogue: 0,0:11:39.09,0:11:40.09,Main,Lilith,0000,0000,0000,,But...
+Dialogue: 0,0:11:40.09,0:11:42.41,Main,Natsume,0000,0000,0000,,C-Come on, Lilith.
+Dialogue: 0,0:11:42.41,0:11:44.88,Main,Natsume,0000,0000,0000,,You heard him.
+Dialogue: 0,0:11:44.88,0:11:45.86,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:11:46.29,0:11:50.81,Main,Lilith,0000,0000,0000,,Please be sure to contact me if you \Nneed anything, okay, young master?
+Dialogue: 0,0:11:50.81,0:11:52.79,Main,Yuuri,0000,0000,0000,,Yeah. Got it.
+Dialogue: 0,0:11:57.47,0:12:00.07,Main,Yuuri,0000,0000,0000,,That about does it for the first mission.
+Dialogue: 0,0:12:00.07,0:12:01.13,Main,Yuuri,0000,0000,0000,,Now we just...
+Dialogue: 0,0:12:08.41,0:12:09.62,Main,Tsukasa,0000,0000,0000,,Where's the target?
+Dialogue: 0,0:12:10.14,0:12:12.90,Main,Yuuri,0000,0000,0000,,We've successfully taken her out.
+Dialogue: 0,0:12:13.34,0:12:15.21,Main,Yuuri,0000,0000,0000,,Hello, Fujisaki-san.
+Dialogue: 0,0:12:16.07,0:12:17.28,Main,Fujisaki,0000,0000,0000,,Good day.
+Dialogue: 0,0:12:19.64,0:12:22.19,Main,Fujisaki,0000,0000,0000,,My young lady has informed \Nme of the situation.
+Dialogue: 0,0:12:22.19,0:12:25.72,Main,Fujisaki,0000,0000,0000,,With respect, I will be directing the party.
+Dialogue: 0,0:12:25.72,0:12:27.72,Main,Fujisaki,0000,0000,0000,,Do I have permission from the both of you?
+Dialogue: 0,0:12:27.72,0:12:30.22,Main,Yuuri; Tsukasa,0000,0000,0000,,Yes. Please and thank you.
+Dialogue: 0,0:12:30.48,0:12:33.01,Main,Fujisaki,0000,0000,0000,,Then, first, young lady...
+Dialogue: 0,0:12:33.01,0:12:35.70,Main,Tsukasa,0000,0000,0000,,Okay! Tell me what to do!
+Dialogue: 0,0:12:39.00,0:12:42.86,Main,Tsukasa,0000,0000,0000,,Why am I the one making the decorations?!
+Dialogue: 0,0:12:43.70,0:12:44.87,Main,Yuuri,0000,0000,0000,,Done.
+Dialogue: 0,0:12:45.12,0:12:46.13,Main,Fujisaki,0000,0000,0000,,Indeed.
+Dialogue: 0,0:12:46.13,0:12:48.97,Main,Fujisaki,0000,0000,0000,,Now we just need to decorate it, and it's done.
+Dialogue: 0,0:12:49.80,0:12:52.70,Main,Fujisaki,0000,0000,0000,,Yuuri-sama, please hold still for a moment.
+Dialogue: 0,0:12:54.46,0:12:55.85,Main,Fujisaki,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:12:55.85,0:12:58.32,Main,Fujisaki,0000,0000,0000,,You had some whipped cream on your nose.
+Dialogue: 0,0:12:58.71,0:12:59.90,Main,Yuuri,0000,0000,0000,,Thanks.
+Dialogue: 0,0:12:59.90,0:13:02.46,Main,Yuuri,0000,0000,0000,,You're very thoughtful, Fujisaki-san.
+Dialogue: 0,0:13:02.93,0:13:06.73,Main,Fujisaki,0000,0000,0000,,No, I'm just used to doing these \Nkinds of things for the young lady.
+Dialogue: 0,0:13:07.25,0:13:09.72,Main,Fujisaki,0000,0000,0000,,The young lady is rather clumsy.
+Dialogue: 0,0:13:09.72,0:13:11.25,Main,Fujisaki,0000,0000,0000,,I have to keep an eye on her, or...
+Dialogue: 0,0:13:11.72,0:13:13.30,Main,Fujisaki,0000,0000,0000,,Is something the matter?
+Dialogue: 0,0:13:13.30,0:13:17.03,Main,Yuuri,0000,0000,0000,,No, I just realized the two of \Nyou really do love each other.
+Dialogue: 0,0:13:17.03,0:13:18.79,Main,Fujisaki,0000,0000,0000,,L-Love?
+Dialogue: 0,0:13:19.22,0:13:20.11,Main,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:13:20.11,0:13:22.20,Main,Yuuri,0000,0000,0000,,I kind of envy you.
+Dialogue: 0,0:13:27.68,0:13:28.90,Main,Fujisaki,0000,0000,0000,,I'm confiscating this.
+Dialogue: 0,0:13:29.89,0:13:33.18,Main,Tsukasa,0000,0000,0000,,But it's such a rare pairing!
+Dialogue: 0,0:13:35.49,0:13:38.96,Main,Tsukasa,0000,0000,0000,,Making memories to keep is important, isn't it?
+Dialogue: 0,0:13:39.61,0:13:41.43,Main,Yuuri,0000,0000,0000,,Yeah, it is.
+Dialogue: 0,0:13:42.21,0:13:44.05,Main,Tsukasa,0000,0000,0000,,Hey, Fujisaki...
+Dialogue: 0,0:13:44.81,0:13:48.56,Main,Tsukasa,0000,0000,0000,,I'd like to help cook, too.
+Dialogue: 0,0:13:51.68,0:13:56.06,Main,Fujisaki,0000,0000,0000,,Then, young lady, could you please \Nput the strawberries on the cake?
+Dialogue: 0,0:13:58.09,0:13:59.65,Main,Tsukasa,0000,0000,0000,,I can do that!
+Dialogue: 0,0:14:07.54,0:14:09.46,Italics,Natsume,0000,0000,0000,,C-Crap...
+Dialogue: 0,0:14:09.46,0:14:11.43,Italics,Natsume,0000,0000,0000,,I'm getting nervous.
+Dialogue: 0,0:14:11.82,0:14:14.67,Italics,Natsume,0000,0000,0000,,What are you supposed to talk \Nabout in these situations?
+Dialogue: 0,0:14:14.93,0:14:17.69,Italics,Natsume,0000,0000,0000,,I know. I'll Kookle it.
+Dialogue: 0,0:14:20.47,0:14:22.60,Main,Text,0000,0000,0000,,{\an7\fs13\c&H353837&\3c&HF7FAF8&\shad0\pos(30,20)}First time out together conversations\N{\c&H84E178&\u1}Conversations Can Make or Break a First Date\N Is It a Date if You Go Out Together? Conversation Expert Explains\NSigns That They like You Back
+Dialogue: 0,0:14:22.64,0:14:26.43,Main,Text,0000,0000,0000,,{\fad(450,0)\an7\fs13\c&H353837&\3c&HF7FAF8&\shad0\pos(30,20)\c&H84E178&\u1}Date Plans for Your First-Time Meeting\N No Conversation Topics? No Problem! Perfect Dating Spots\N [Relationship Quiz] Places to Go Before You're Going Steady
+Dialogue: 0,0:14:26.79,0:14:29.13,Italics,Natsume,0000,0000,0000,,It's totally useless.
+Dialogue: 0,0:14:29.52,0:14:31.90,Main,Lilith,0000,0000,0000,,Is something the matter, Natsume?
+Dialogue: 0,0:14:31.90,0:14:34.67,Main,Natsume,0000,0000,0000,,Huh? No, uh...
+Dialogue: 0,0:14:36.07,0:14:37.82,Main,Text,0000,0000,0000,,{\an8\b1\c&H1A5C7F&\3c&HB1D7DF&\shad0\pos(72,75)\bord4}Delicious\N{\fnArial\fs30\c&HBEE9F2&\3c&H1B577C&}Crêpes
+Dialogue: 0,0:14:39.08,0:14:40.54,Main,Natsume,0000,0000,0000,,Let's have crêpes.
+Dialogue: 0,0:14:40.54,0:14:42.19,Main,Natsume,0000,0000,0000,,I'll go buy some.
+Dialogue: 0,0:14:42.19,0:14:44.06,Main,Natsume,0000,0000,0000,,Wait here, Lilith.
+Dialogue: 0,0:14:44.87,0:14:47.20,Main,Lilith,0000,0000,0000,,Natsume! You shouldn't run, or...
+Dialogue: 0,0:14:49.61,0:14:50.70,Main,Lilith,0000,0000,0000,,Natsume!
+Dialogue: 0,0:14:50.97,0:14:52.57,Main,Lilith,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:14:52.57,0:14:54.57,Main,Natsume,0000,0000,0000,,I-I'm fine.
+Dialogue: 0,0:14:54.57,0:14:56.72,Main,Lilith,0000,0000,0000,,You aren't fine at all!
+Dialogue: 0,0:15:00.95,0:15:02.54,Italics,Natsume,0000,0000,0000,,I look so stupid.
+Dialogue: 0,0:15:03.52,0:15:04.62,Main,Lilith,0000,0000,0000,,Natsume.
+Dialogue: 0,0:15:04.62,0:15:06.78,Main,Lilith,0000,0000,0000,,Please use this. I soaked it in water.
+Dialogue: 0,0:15:07.43,0:15:08.72,Main,Natsume,0000,0000,0000,,Thanks.
+Dialogue: 0,0:15:11.31,0:15:12.68,Italics,Lilith,0000,0000,0000,,O-Okay.
+Dialogue: 0,0:15:12.68,0:15:13.92,Italics,Lilith,0000,0000,0000,,Now's my chance.
+Dialogue: 0,0:15:13.92,0:15:17.82,Italics,Natsume,0000,0000,0000,,I need to apologize for my embarrassing \Nbehavior and for everything that's happened.
+Dialogue: 0,0:15:18.16,0:15:20.83,Main,Natsume,0000,0000,0000,,L-Lilith... About today—
+Dialogue: 0,0:15:20.20,0:15:22.28,Top,Lilith,0000,0000,0000,,Thank you for everything \Nyou've done for me today.
+Dialogue: 0,0:15:23.21,0:15:27.69,Main,Lilith,0000,0000,0000,,You invited me out thinking \NI might be depressed, right?
+Dialogue: 0,0:15:27.95,0:15:30.42,Main,Natsume,0000,0000,0000,,I wasn't really...
+Dialogue: 0,0:15:31.19,0:15:33.32,Main,Lilith,0000,0000,0000,,Are you okay with this, though?
+Dialogue: 0,0:15:33.32,0:15:36.55,Main,Lilith,0000,0000,0000,,There must have been someone you \Nwanted to spend the day with.
+Dialogue: 0,0:15:36.55,0:15:38.21,Main,Natsume,0000,0000,0000,,H-Huh?!
+Dialogue: 0,0:15:38.21,0:15:39.76,Main,Natsume,0000,0000,0000,,Why would there be?!
+Dialogue: 0,0:15:41.09,0:15:42.69,Main,Lilith,0000,0000,0000,,Is that so?
+Dialogue: 0,0:15:42.69,0:15:45.69,Main,Lilith,0000,0000,0000,,I saw the Christmas special in \Nthe magazine you were reading.
+Dialogue: 0,0:15:45.69,0:15:48.47,Main,Lilith,0000,0000,0000,,I thought there was someone \Nyou had feelings for.
+Dialogue: 0,0:15:48.47,0:15:51.57,Main,Natsume,0000,0000,0000,,Th-That was y—
+Dialogue: 0,0:15:52.40,0:15:53.70,Main,Natsume,0000,0000,0000,,Never mind.
+Dialogue: 0,0:15:58.00,0:16:01.03,Main,Lilith,0000,0000,0000,,Let's enjoy the day, Natsume.
+Dialogue: 0,0:16:01.03,0:16:02.68,Main,Natsume,0000,0000,0000,,Of course we will!
+Dialogue: 0,0:16:16.68,0:16:17.90,Main,Lilith,0000,0000,0000,,I'm so glad.
+Dialogue: 0,0:16:17.90,0:16:19.47,Main,Lilith,0000,0000,0000,,It looks good on you.
+Dialogue: 0,0:16:19.95,0:16:24.32,Main,Natsume,0000,0000,0000,,These cutesy things suit you better.
+Dialogue: 0,0:16:24.32,0:16:26.13,Main,Lilith,0000,0000,0000,,That's not true.
+Dialogue: 0,0:16:26.13,0:16:28.48,Main,Lilith,0000,0000,0000,,You're very cute, Natsume.
+Dialogue: 0,0:16:30.43,0:16:32.69,Main,Natsume,0000,0000,0000,,You're so embarrassing.
+Dialogue: 0,0:16:33.84,0:16:35.18,Main,Natsume,0000,0000,0000,,Thanks.
+Dialogue: 0,0:16:35.18,0:16:36.74,Main,Lilith,0000,0000,0000,,You're welcome.
+Dialogue: 0,0:16:41.25,0:16:42.25,Main,Lilith,0000,0000,0000,,Natsume?
+Dialogue: 0,0:16:42.91,0:16:45.39,Main,Natsume,0000,0000,0000,,Lilith... I have something for you, too.
+Dialogue: 0,0:16:45.39,0:16:46.61,Main,Natsume,0000,0000,0000,,Here.
+Dialogue: 0,0:16:48.35,0:16:50.09,Main,Lilith,0000,0000,0000,,May I open it?
+Dialogue: 0,0:16:57.52,0:17:03.66,Main,Natsume,0000,0000,0000,,I was planning to figure out what you\Nmight like and buy it today, but...
+Dialogue: 0,0:17:05.55,0:17:09.41,Main,Natsume,0000,0000,0000,,I'm thinking of going back \Nto the mansion soon.
+Dialogue: 0,0:17:09.78,0:17:13.77,Main,Natsume,0000,0000,0000,,So you'd better use it to write \Nme a letter once in a while.
+Dialogue: 0,0:17:14.51,0:17:16.50,Main,Lilith,0000,0000,0000,,I will. I promise.
+Dialogue: 0,0:17:22.86,0:17:25.97,Main,Lilith,0000,0000,0000,,Thank you, Natsume.
+Dialogue: 0,0:17:29.86,0:17:31.12,Italics,Natsume,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:31.12,0:17:33.63,Italics,Natsume,0000,0000,0000,,I didn't think they'd keep it so dark.
+Dialogue: 0,0:17:41.09,0:17:43.12,Main,Natsume,0000,0000,0000,,Look at this, Lilith!
+Dialogue: 0,0:17:43.45,0:17:44.35,Main,Natsume,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:45.73,0:17:48.23,Italics,Natsume,0000,0000,0000,,Oh, no! Is she inside already?
+Dialogue: 0,0:17:50.30,0:17:52.46,Main,Lilith,0000,0000,0000,,Merry Christmas!
+Dialogue: 0,0:17:53.92,0:17:55.85,Main,Natsume,0000,0000,0000,,Huh? Lilith...
+Dialogue: 0,0:17:55.85,0:17:57.30,Main,Natsume,0000,0000,0000,,What about the surprise?
+Dialogue: 0,0:17:57.30,0:17:58.52,Main,Natsume,0000,0000,0000,,What's going on?
+Dialogue: 0,0:17:59.67,0:18:01.75,Main,Yuuri,0000,0000,0000,,Sorry we didn't tell you.
+Dialogue: 0,0:18:01.75,0:18:02.98,Main,Yuuri,0000,0000,0000,,The truth is...
+Dialogue: 0,0:18:04.08,0:18:05.66,Flashback - Sus Maid,Lilith,0000,0000,0000,,Young master?
+Dialogue: 0,0:18:05.66,0:18:08.62,Flashback - Sus Maid,Lilith,0000,0000,0000,,What's the matter? It's so late.
+Dialogue: 0,0:18:12.39,0:18:14.30,Flashback - Sus Maid,Lilith,0000,0000,0000,,I see.
+Dialogue: 0,0:18:14.30,0:18:16.61,Flashback - Sus Maid,Lilith,0000,0000,0000,,So that's what you've \Nbeen doing with Natsume.
+Dialogue: 0,0:18:16.61,0:18:17.90,Flashback - Sus Maid,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:18:17.90,0:18:20.34,Flashback - Sus Maid,Yuuri,0000,0000,0000,,We wanted to surprise you.
+Dialogue: 0,0:18:20.34,0:18:24.09,Flashback - Sus Maid,Yuuri,0000,0000,0000,,But I couldn't keep a \Nsecret from you, Lilith.
+Dialogue: 0,0:18:24.33,0:18:27.04,Flashback - Sus Maid,Yuuri,0000,0000,0000,,I have to apologize to \NNatsume tomorrow, too.
+Dialogue: 0,0:18:27.04,0:18:28.28,Flashback - Sus Maid,Lilith,0000,0000,0000,,Young master...
+Dialogue: 0,0:18:28.68,0:18:30.79,Flashback - Sus Maid,Yuuri,0000,0000,0000,,Sorry to bug you so late.
+Dialogue: 0,0:18:35.47,0:18:37.48,Flashback - Sus Maid,Lilith,0000,0000,0000,,Just a moment, young master.
+Dialogue: 0,0:18:38.84,0:18:42.87,Flashback - Sus Maid,Lilith,0000,0000,0000,,I just came up with a great idea to \Nmake sure we don't disappoint Natsume.
+Dialogue: 0,0:18:44.67,0:18:49.75,Main,Natsume,0000,0000,0000,,So I was the one who was being \Nsurprised, and you were...
+Dialogue: 0,0:18:54.77,0:18:56.42,Main,Natsume,0000,0000,0000,,What's wrong with you?
+Dialogue: 0,0:18:57.26,0:18:58.66,Main,Fujisaki,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:18:58.66,0:19:00.84,Main,Natsume,0000,0000,0000,,F-Fujisaki-senpai?!
+Dialogue: 0,0:19:00.84,0:19:04.55,Main,Natsume,0000,0000,0000,,H-H-H-Hello!
+Dialogue: 0,0:19:06.22,0:19:07.82,Main,Tsukasa,0000,0000,0000,,Come on, Natsume-san.
+Dialogue: 0,0:19:07.82,0:19:09.98,Main,Tsukasa,0000,0000,0000,,I'm sure you've got a lot to say.
+Dialogue: 0,0:19:09.98,0:19:12.21,Main,Tsukasa,0000,0000,0000,,Please come in.
+Dialogue: 0,0:19:12.69,0:19:14.43,Main,Yuuri,0000,0000,0000,,Yeah, you should.
+Dialogue: 0,0:19:16.31,0:19:17.86,Main,Yuuri,0000,0000,0000,,Let's go, Natsume.
+Dialogue: 0,0:19:50.62,0:19:52.94,Main,Lilith,0000,0000,0000,,Thank you for your help today.
+Dialogue: 0,0:19:53.17,0:19:54.17,Main,Fujisaki,0000,0000,0000,,Not at all.
+Dialogue: 0,0:19:54.17,0:19:56.88,Main,Fujisaki,0000,0000,0000,,The young lady seems to \Nhave enjoyed it, as well.
+Dialogue: 0,0:19:58.02,0:20:01.86,Main,Tsukasa,0000,0000,0000,,Fujisaki in a mini-skirt Santa outfit...
+Dialogue: 0,0:20:04.61,0:20:07.65,Main,Fujisaki,0000,0000,0000,,Thank you for all your work today, Yuuri.
+Dialogue: 0,0:20:08.05,0:20:11.85,Main,Fujisaki,0000,0000,0000,,I hope you'll continue being \Nyoung Tsukasa's friend.
+Dialogue: 0,0:20:12.19,0:20:13.64,Main,Yuuri,0000,0000,0000,,Of course.
+Dialogue: 0,0:20:13.64,0:20:16.50,Main,Yuuri,0000,0000,0000,,I hope you come by again, too, Fujisaki-san.
+Dialogue: 0,0:20:19.45,0:20:20.30,Main,Fujisaki,0000,0000,0000,,Well, then...
+Dialogue: 0,0:20:29.82,0:20:33.38,Main,Lilith,0000,0000,0000,,Young master, you did fantastic today.
+Dialogue: 0,0:20:33.38,0:20:35.34,Main,Yuuri,0000,0000,0000,,Thanks to you, too, Lilith.
+Dialogue: 0,0:20:35.34,0:20:37.38,Main,Yuuri,0000,0000,0000,,That was an impressive act.
+Dialogue: 0,0:20:38.68,0:20:40.22,Main,Lilith,0000,0000,0000,,Thank you.
+Dialogue: 0,0:20:42.51,0:20:45.81,Main,Yuuri,0000,0000,0000,,Did you pick out Natsume's \Nhair accessory, too?
+Dialogue: 0,0:20:45.81,0:20:46.81,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:20:46.81,0:20:48.73,Main,Lilith,0000,0000,0000,,It suits her well, doesn't it?
+Dialogue: 0,0:20:48.73,0:20:49.73,Main,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:49.73,0:20:51.77,Main,Yuuri,0000,0000,0000,,I'm sure she appreciated it.
+Dialogue: 0,0:20:53.74,0:20:55.91,Main,Lilith,0000,0000,0000,,What about you, young master?
+Dialogue: 0,0:21:03.28,0:21:06.40,Flashback - Sus Maid,Yuuri,0000,0000,0000,,Lilith, how do I do this part?
+Dialogue: 0,0:21:06.40,0:21:10.42,Flashback - Sus Maid,Lilith,0000,0000,0000,,Pass the needle under this knot.
+Dialogue: 0,0:21:22.15,0:21:24.91,Main,Yuuri,0000,0000,0000,,I hope Natsume likes it.
+Dialogue: 0,0:21:25.44,0:21:27.68,Main,Lilith,0000,0000,0000,,Yes, I'm sure she will.
+Dialogue: 0,0:21:37.03,0:21:40.99,Main,Text,0000,0000,0000,,{\an8\c&H421B21&\3c&H633442&\shad0\fs18\fnArial}To Natsume:\NThank you{missing}!\NMerry Christmas\N-Yuuri
+Dialogue: 0,0:23:19.01,0:23:24.01,Ep_Title - Sus Maid,Text,0000,0000,0000,,{\an5\blur2\pos(320,250)}Next Time\NEpisode 11: It Must Have Always Been...
+
+ 
